@@ -1,5 +1,16 @@
 # Changelog / 更新记录
 
+## 1.1.2 — 2026-12-24
+
+- Settings is organized into Menu Bar, Clock, Spacing, and About, with a setup guide and the list of hidden apps. Added Simplified Chinese and a new app icon.
+- MenuTrim explains next to the arrow why icons could not be hidden. Automatic hiding waits while you use the menu bar or an open menu, and hiding retries when apps start or quit at the same moment.
+- Added clock presets, single-character Chinese weekdays, and time zone search. The clock updates immediately after sleep or a time zone change.
+- Reduced background work.
+- 设置分为菜单栏、时钟、间距和关于四个标签页，提供使用说明和已隐藏应用列表。新增简体中文和新应用图标。
+- 无法隐藏图标时，会在箭头旁说明原因。使用菜单栏或已打开的菜单时，自动隐藏会等待；隐藏过程中恰好有应用启动或退出时，会自动重试。
+- 新增时钟预设样式、单字中文星期和时区搜索。睡眠唤醒或时区变化后，时钟立即更新。
+- 降低后台开销。
+
 ## 1.0.3 — 2026-11-22
 
 - Added a separate MenuTrim clock with customizable time, date, weekday, and time zone.
