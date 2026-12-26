@@ -1,5 +1,12 @@
 # Changelog / 更新记录
 
+## 1.1.3 — 2026-12-26
+
+- Fixed icons that would not hide when an app without a visible icon reported an old position over the arrow. MenuTrim now uses the positions macOS actually draws.
+- An icon whose position is unclear stays visible and is named in Settings, while the other icons left of the arrow still hide.
+- 修复图标无法隐藏的问题：没有显示图标的应用上报的旧位置与箭头重叠时，会导致所有图标都不隐藏。现在改为以 macOS 实际显示的位置为准。
+- 位置无法确认的图标保持显示，并在设置中列出应用名称，箭头左侧的其他图标照常隐藏。
+
 ## 1.1.2 — 2026-12-24
 
 - Settings is organized into Menu Bar, Clock, Spacing, and About, with a setup guide and the list of hidden apps. Added Simplified Chinese and a new app icon.
